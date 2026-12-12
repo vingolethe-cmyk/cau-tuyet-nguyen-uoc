@@ -242,7 +242,7 @@ export function PublicGlobeClient({
             className="flex-1 min-h-[52px] px-4 rounded-2xl bg-gradient-to-r from-[#E4B752] via-[#F5D076] to-[#FFE59E] text-midnight font-bold text-sm shadow-[0_6px_28px_rgba(245,208,118,0.45)] hover:brightness-105 active:scale-[0.98] transition flex items-center justify-center gap-2"
           >
             <Sparkles className="w-4 h-4 shrink-0" aria-hidden="true" />
-            <span>Gửi Điều Ước Của Bạn</span>
+            <span>Gửi Lời Chúc</span>
           </button>
 
           {isOwner && (

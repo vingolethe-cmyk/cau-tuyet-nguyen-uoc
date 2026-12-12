@@ -100,7 +100,7 @@ export function SendWishModal({
                   id="send-wish-title"
                   className="font-serif text-xl font-bold text-cream mt-0.5"
                 >
-                  Gửi Điều Ước Của Bạn
+                  Gửi Lời Chúc
                 </h2>
                 <p className="text-xs text-cream-muted mt-0.5 line-clamp-1">
                   Tới: {globeTitle}
