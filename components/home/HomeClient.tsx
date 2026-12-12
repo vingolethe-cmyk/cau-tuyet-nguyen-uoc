@@ -34,6 +34,7 @@ export function HomeClient({ isAuthenticated }: HomeClientProps) {
   const [info, setInfo] = useState<string | null>(null);
 
   useEffect(() => {
+    getMusicBox().preload();
     return () => {
       getMusicBox().stop();
     };

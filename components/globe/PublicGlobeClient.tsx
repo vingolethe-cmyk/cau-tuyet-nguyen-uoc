@@ -110,8 +110,9 @@ export function PublicGlobeClient({
     return () => window.removeEventListener("devicemotion", onMotion);
   }, [motionGranted, triggerShake]);
 
-  // Dừng nhạc hộp khi rời trang
+  // Khởi tạo sẵn trình phát nhạc YouTube ẩn & dừng nhạc khi rời trang
   useEffect(() => {
+    getMusicBox().preload();
     return () => {
       getMusicBox().stop();
     };
